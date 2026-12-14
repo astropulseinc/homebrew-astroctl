@@ -6,8 +6,11 @@ Homebrew formula for installing [astroctl](https://astropulse.io/docs/latest/cli
 
 ```bash
 brew tap astropulseinc/astroctl
+brew trust astropulseinc/astroctl
 brew install astroctl
 ```
+
+Homebrew 6.0 and newer load formulae from a third-party tap only after you trust it, which is what `brew trust` does.
 
 ## Usage
 
