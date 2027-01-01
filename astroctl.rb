@@ -2,8 +2,8 @@ class Astroctl < Formula
   desc "Command-line interface for Astropulse"
   homepage "https://github.com/astropulseinc/astroctl"
   url "https://storage.googleapis.com/astroctl-cli/astroctl-darwin.amd64.tar.gz"
-  version "1.0.9"
-  sha256 "ab858f1420997b8fbd3742a111f7570bf8878a9550315a23823004bc52dcd394"
+  version "1.0.10"
+  sha256 "330a6655244496fa43731740e2ea5159fa4a826efde0a83a1f95c2317c7607ee"
   license "MIT"
 
   livecheck do
@@ -13,7 +13,7 @@ class Astroctl < Formula
 
   on_arm do
     url "https://storage.googleapis.com/astroctl-cli/astroctl-darwin.arm64.tar.gz"
-    sha256 "4a4befa4f9c5586dcb22dd2f9f5b897869f06b7e0fb3c48a65b5a6c2369d5dcc"
+    sha256 "8afbc57021da3989f561d28bfb0d1be0500fd48f2722576ad9844bd89062dea2"
   end
 
   def install
